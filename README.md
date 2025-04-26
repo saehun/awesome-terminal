@@ -19,6 +19,9 @@
 - [sad](https://github.com/ms-jpq/sad) CLI search and replace | Space Age seD
 - [amber](https://github.com/dalance/amber) A code search / replace tool
 
+### Developer Productivity
+- [Telert](https://github.com/navig-me/telert) Send notifications (Telegram, Slack, Teams, Desktop) when terminal commands complete.
+
 ### Data Processing
 
 - [htmlq](https://github.com/mgdm/htmlq) Like jq, but for HTML.
