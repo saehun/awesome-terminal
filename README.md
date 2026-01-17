@@ -34,6 +34,7 @@
 ### Etc
 
 - [hyperfine](https://github.com/sharkdp/hyperfine) A command-line benchmarking tool
+- [agent-manager](https://github.com/fractalmind-ai/agent-manager-skill) Manage multiple CLI AI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling.
 - [ddosify](https://github.com/ddosify/ddosify) High-performance load testing tool, written in Golang.
 - [history](https://github.com/ddworken/hishtory) hiSHtory: Better Shell History written in Golang.
 - [ov](https://github.com/noborus/ov) 🎑Feature-rich terminal-based text viewer. It is a so-called terminal pager.
