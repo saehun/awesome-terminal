@@ -38,6 +38,7 @@
 - [history](https://github.com/ddworken/hishtory) hiSHtory: Better Shell History written in Golang.
 - [ov](https://github.com/noborus/ov) 🎑Feature-rich terminal-based text viewer. It is a so-called terminal pager.
 - [walk](https://github.com/antonmedv/walk) Terminal file manager
+- [lifeos-cli](https://github.com/liujuanjuan1984/lifeos-cli) Terminal-native LifeOS for managing personal workflows and habits.
 
 ### Disk usage
 
